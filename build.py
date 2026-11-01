@@ -134,7 +134,7 @@ def state_page(s):
 <dt>Keep records how long</dt><dd>{esc(s.get('retention'))}</dd>
 </dl>"""
 
-    notes = f"<h2>Worth knowing</h2><p>{esc(s.get('notes'))}</p>" if s.get("notes") else ""
+    notes = f"<h2>Worth knowing</h2><p>{esc(s.get('parent_note'))}</p>" if s.get("parent_note") else ""
 
     body = f"""<span class="badge {level}">{BADGE_TEXT[level]}</span>
 <h1>Homeschool record keeping in {name}</h1>

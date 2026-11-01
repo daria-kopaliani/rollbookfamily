@@ -16,6 +16,7 @@
     "link": "https://www.akleg.gov/basis/statutes.asp#14.30.010",
     "hslda_link": "https://hslda.org/legal/alaska",
     "notes": "AS 14.30.010(b)(12) exempts a child 'being educated in the child's home by a parent or legal guardian' with no conditions whatsoever (verified against statute text). Alternatives: state-funded correspondence/homeschool programs (allotments ~$2,700/student in 2025-26, certified-teacher contact, testing in some grades), private school exemption, certified tutor. Alexander v. State allotment litigation (trial court struck allotment statutes 2024; AK Supreme Court vacated and remanded July 2024; still unresolved on remand) affects only correspondence-program allotments, not the (b)(12) exemption. Some secondary sites claim grade 4/6/8 testing for homeschoolers \u2014 that applies only to correspondence programs; the statute imposes none (statute wins).",
+    "parent_note": "Alaska also offers state-funded correspondence programs with yearly allotments. Those programs have their own rules, such as certified-teacher contact and testing in some grades.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   },
@@ -36,6 +37,7 @@
     "link": "https://www.alabamaachieves.org/homeschool/",
     "hslda_link": "https://hslda.org/legal/alabama",
     "notes": "No homeschool statute per se; three options: church school (most used), private school (homeschools may operate under a K-12 private school per ALSDE definitions, Ala. Code \u00a7 16-28-1), or certified private tutor (\u00a7 16-28-5: state-certified, 3 hrs/day for 140 days/yr between 8am-4pm, public-school subjects, daily register, reports to superintendent). 2024 CHOOSE Act (eff. 2025-26) gives ESAs of $2,000/homeschool student (family cap $4,000), income-capped until 2027-28; church schools by definition may not receive state/federal funding. No statute/HSLDA disagreement found.",
+    "parent_note": "Most families homeschool through a church school. The other legal options are a private school or a certified private tutor; the tutor option has much stricter rules.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -56,6 +58,7 @@
     "link": "https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/home-school-rules-and-laws",
     "hslda_link": "https://hslda.org/legal/arkansas",
     "notes": "NOI cannot be filed if student has pending disciplinary action, open truancy case, unreturned school property, or a registered sex offender in the home (\u00a7 6-15-503(b)). LEARNS-era: Education Freedom Account (ESA) open to all K-12 incl. homeschoolers from 2025-26 (EFA participants take on program-specific requirements); Act 728 of 2025 repealed the private-school radius limit for extracurricular participation; ADE memo COM-25-076 (2025) moved NOI to online portal opening June 1 and added 5-day-waiver checkbox. Source disagreement: ed.gov's AR summary still describes repealed pre-2015 provisions (curriculum description, in-person first filing) \u2014 current \u00a7 6-15-503 requires only basic student/parent info; statute controls.",
+    "parent_note": "You cannot file the notice while your child has pending school discipline, an open truancy case or unreturned school property. The online notice portal opens June 1.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -82,6 +85,7 @@
     "link": "https://www.azleg.gov/ars/15/00802.htm",
     "hslda_link": "https://hslda.org/legal/arizona",
     "notes": "Compulsory ages 6-16. Notarization is required by the county affidavit forms (statute says 'affidavit'). Universal ESA (Empowerment Scholarship Account) is a distinct legal category: ESA contract families must NOT file the homeschool affidavit. No 2024-2026 amendments to \u00a7 15-802 found (verified against current azleg.gov text). HSLDA's summary matches the statute.",
+    "parent_note": "Families who sign an Empowerment Scholarship Account (ESA) contract must not file the homeschool affidavit. Tell the county superintendent within 30 days if you stop homeschooling.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -111,6 +115,7 @@
     "link": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=33190",
     "hslda_link": "https://hslda.org/legal/california",
     "notes": "Alternatives: enroll in a private school satellite program (PSP, filed under the PSP's affidavit), instruction by a credentialed tutor (\u00a7 48224), or public charter/independent study. Instruction must be in English. No substantive 2024-2026 changes; 2025-26 PSA form unchanged. HSLDA lists teacher qualifications only for the tutor option, consistent with statute.",
+    "parent_note": "Instruction must be in English. Other legal options are a private school satellite program (PSP), a credentialed tutor, or public charter or independent study.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -139,6 +144,7 @@
     "link": "https://ed.cde.state.co.us/choice/homeschool",
     "hslda_link": "https://hslda.org/legal/colorado",
     "notes": "Alternatives: enroll in an independent/parochial school that offers an umbrella program (test results filed there instead), or home instruction by a Colorado-licensed teacher (exempt from the homeschool statute's notice/testing). Only recent amendment: 2024 Ch. 236 (effective 5/23/2024) \u2014 dual-enrollment pupil-count/funding provision; no change to family requirements. Statute text (FindLaw/Justia 2024-25) matches CDE guidance on all numbers.",
+    "parent_note": "You can instead join a private school umbrella program (test results go to the school), or teach as a Colorado-licensed teacher, which is exempt from the homeschool notice and testing rules.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -167,7 +173,8 @@
     "retention": "statute silent; recommended: keep an attendance log, curriculum outline/booklist, and work samples so 'equivalent instruction' can be shown if ever questioned",
     "link": "https://www.cga.ct.gov/current/pub/chap_168.htm#sec_10-184",
     "hslda_link": "https://hslda.org/legal/connecticut",
-    "notes": "Major change enacted: HB 5468 became Public Act 26-37 (signed May 26, 2026), CT's first homeschool oversight law \u2014 in-person district withdrawal form starting school year 2027-28; DCF abuse/neglect-registry withdrawal restriction effective July 1, 2027; annual 'intent to educate' form (public/nonpublic/home) due Oct 1 starting 2028-29. HSLDA has said it will challenge it. Nothing yet in force as of Aug 2026. Source disagreement: US ED's CT page says an NOI is 'required' \u2014 the statute contains no notice requirement (NOI exists only in non-binding SDE guidance); statute controls.",
+    "notes": "Major change enacted: HB 5468 became Public Act 26-37 (signed May 26, 2026), CT's first homeschool oversight law \u2014 in-person district withdrawal form starting school year 2027-28; DCF abuse/neglect-registry withdrawal restriction effective July 1, 2027; annual 'intent to educate' form (public/nonpublic/home) due Oct 1 starting 2028-29. HSLDA has said it will challenge it. Nothing yet in force as of Aug 2026. Source disagreement: US ED's CT page says an NOI is 'required' \u2014 the statute contains no notice requirement (NOI exists only in non-binding SDE guidance); statute controls. Verified against cga.ct.gov Chapter 168 (Sec. 10-184, current text: no notice, hours or testing rule for equivalent instruction) and the enrolled Public Act 26-37 PDF on cga.ct.gov (approved May 26, 2026) 2026-11-01. PA 26-37 Sec. 1 takes effect July 1, 2027: it renames home instruction 'parent-managed learning' and keeps the subject list. It adds the in-person withdrawal form with a DCF records check from 2027-28 and the annual intent-to-educate form (due Oct 1) from 2028-29. No home-instruction duty from PA 26-37 is in force as of 2026-11-01.",
+    "parent_note": "A new law starts July 1, 2027: withdrawing a child from school will need an in-person form with a child-welfare records check. From Oct 1, 2028, an annual intent-to-educate form is due.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -197,6 +204,7 @@
     "link": "https://osse.dc.gov/publication/dc-home-school-law",
     "hslda_link": "https://hslda.org/legal/district-of-columbia",
     "notes": "Only one legal option; instruction only by parent/legal guardian. Compulsory ages 5-18; NOIs filed via OSSE online homeschool portal. Verified against the final 2008 OSSE rulemaking text \u2014 the circulating draft version differs (180 days, daily attendance/hours log, immunization evidence, 3 reviews/yr were NOT adopted). Citation quirk: OSSE materials cite '5-E DCMR ch. 52' while dcregs.dc.gov codifies it as Title 5-A ch. 52 \u2014 same rules. Deficiency process: corrective action plan, appeal to State Superintendent, then DC Superior Court (\u00a7 5208).",
+    "parent_note": "Send the renewal notification by Aug 15 each year, and file a discontinuation form 15 business days before you stop. Only a parent or legal guardian may teach.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -217,6 +225,7 @@
     "link": "https://delcode.delaware.gov/title14/c027/sc01/index.html",
     "hslda_link": "https://hslda.org/legal/delaware",
     "notes": "\u00a7 2703A recognizes single-family, multi-family, and single-family-coordinated-with-district homeschools; nearly all families use the single-family type. DE DOE page: education.delaware.gov/families/k12/homeschools-and-private-schools/. Source tension: HSLDA lists 'no mandated subjects,' while 14 Del. C. \u00a7 2703 conditions the attendance exemption on 'regular and thorough instruction in the subjects prescribed for the public schools' \u2014 a general standard, not an enforced subject list; statute language noted here as the authority.",
+    "parent_note": "There are two filings each year: the fall enrollment report (Aug 11 to Sept 30) and the end-of-year attendance report (June 1 to July 31).",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -237,6 +246,7 @@
     "link": "https://www.flsenate.gov/Laws/Statutes/2025/1002.41",
     "hslda_link": "https://hslda.org/legal/florida",
     "notes": "Alternatives: enroll in a private 'umbrella' school (\u00a7 1002.42 \u2014 no NOI/portfolio/evaluation, school sets its own records) or the Personalized Education Program (PEP) scholarship under \u00a7 1002.395 (created by 2023 HB 1; PEP students are statutorily distinct from \u00a7 1002.41 home education students). 2026 SB 538 rewrote homeschool extracurricular-access provisions (districts may charge fees to PEP students but not traditional home education students). Core \u00a7 1002.41 requirements (one-time NOI, 2-year portfolio, annual evaluation) verified via US ED and FLDOE Parent FAQ (rev. July 2024); flsenate.gov/fldoe.org block automated fetching but the linked statute URL is the canonical current one.",
+    "parent_note": "Keep your portfolio for 2 years. If you stop, file a termination notice within 30 days with a final evaluation. A private umbrella school is an alternative with no district filings.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -263,6 +273,7 @@
     "link": "https://codes.findlaw.com/ga/title-20-education/ga-code-sect-20-2-690/",
     "hslda_link": "https://hslda.org/legal/georgia",
     "notes": "Monthly attendance reports were abolished (2013 HB 283) \u2014 confirmed absent from current statute; DOI now files with the state DOE (online portal apps.gadoe.org/Pages/Home-Study-DOI.aspx \u2014 gadoe.org blocked automated verification but is corroborated by current sources). Only one homeschool option; alternative is enrolling in a private/online school. New for 2025-26: Georgia Promise Scholarship ESA (SB 233, $6,500) \u2014 participants are classified separately and follow the ESA program's own testing/reporting rules, not 20-2-690(c). Statute text verified current through March 28, 2024 (FindLaw); no 2024-2026 changes to the core home study statute found.",
+    "parent_note": "Monthly attendance reports are no longer required. Georgia Promise Scholarship families follow that program's own testing and reporting rules instead.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -283,6 +294,7 @@
     "link": "https://hawaiipublicschools.org/enrolling-in-school/homeschool/",
     "hslda_link": "https://hslda.org/legal/hawaii",
     "notes": "Official rule text verified from BOE PDF (boe.hawaii.gov, rules eff. 1991, compiled 2000 \u2014 no 2024-2026 amendments found). No subjects strictly mandated: \u00a78-12-15 lists subject areas the curriculum 'may include'; curriculum must be structured, cumulative, sequential. Source discrepancy: rule requires testing at grade 10, but the DOE page notes the statewide test is now given in grade 11 \u2014 rule text controls, DOE accommodates. Alternative option: 'alternative educational programs other than home schooling' (\u00a7\u00a78-12-8 to 8-12-12, requires bachelor's-degreed instructors) \u2014 rarely used; also HRS 302A-1132(a)(5) private school exemption.",
+    "parent_note": "Keep a record of instruction hours per week. Testing is required in grades 3, 5, 8 and 10, and the free statewide test can be taken at your local school.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -308,6 +320,7 @@
     "link": "https://www.legis.iowa.gov/docs/ico/chapter/299A.pdf",
     "hslda_link": "https://hslda.org/legal/iowa",
     "notes": "Verified against Iowa Code 2026 ch. 299A. IPI limits: not accredited, max 4 unrelated students, no tuition/fees. Alternatives: Competent Private Instruction \u2014 parent-taught CPI (299A.3, phrased 'may meet': Form A report to district + annual evaluation with 'adequate progress' above 30th percentile, effectively optional since 2013 unless accessing programs) or CPI by/under a licensed practitioner (148 days/yr, 37 per quarter, incl. home school assistance programs). CPI (with reporting) is required for dual enrollment and public-school extracurriculars, which IPI students cannot access. No 2024\u20132026 statutory changes found.",
+    "parent_note": "Independent Private Instruction students cannot take dual enrollment or public-school extracurriculars. For those, use Competent Private Instruction, which has reporting rules.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -329,7 +342,8 @@
     "retention": "statute silent; recommended: voluntarily keep attendance logs, coursework samples, and transcripts for re-enrollment, driver's permits, diplomas, and college admission (HSLDA and Idaho homeschool groups advise this)",
     "link": "https://legislature.idaho.gov/statutesrules/idstat/title33/t33ch2/sect33-202/",
     "hslda_link": "https://hslda.org/legal/idaho",
-    "notes": "Compulsory ages 7-16. Single legal option; 2009 amendments expressly separated home instruction from school attendance rules, and the 2015 parental-rights statute (Idaho Code 32-1010 et seq.) reinforces it. No 2024-2026 legislative changes to homeschool requirements found. UNVERIFIED: legislature.idaho.gov refused automated access, so the statute link could not be loaded directly \u2014 statute text was instead verified via ed.gov's Idaho state-regulation page and Justia's code mirror, which match; the URL is the canonical current statute address per search listings.",
+    "notes": "Compulsory ages 7-16. Single legal option; 2009 amendments expressly separated home instruction from school attendance rules, and the 2015 parental-rights statute (Idaho Code 32-1010 et seq.) reinforces it. No 2024-2026 legislative changes to homeschool requirements found. UNVERIFIED (statute link only): legislature.idaho.gov refused connections again on 2026-11-01 (curl, WebFetch and browser), so the linked statute page could not be load-tested. Substance verified against the Idaho Department of Education Homeschool page and its Home School FAQ PDF (sde.idaho.gov) 2026-11-01: no registration or reporting, no state testing, no teaching license.",
+    "parent_note": "If your child is enrolled in a public school now, withdraw them before you start. Idaho has no registration, testing or teaching-license rules.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -356,7 +370,8 @@
     "retention": "No statutory requirement; keep curriculum plans, attendance and work samples in case a regional superintendent makes a truancy inquiry (parent bears burden of showing adequate instruction)",
     "link": "https://www.ed.gov/birth-grade-12-education/education-choice/state-regulation-of-private-and-home-schools/illinois-state-regulation-of-private-and-home-schools",
     "hslda_link": "https://hslda.org/legal/illinois",
-    "notes": "Statute: 105 ILCS 5/26-1 (private-school exemption; People v. Levisen, 1950); the six-subject 'branches of education' list is ISBE guidance interpreting the statute, and instruction must be in English. HB 2827 'Homeschool Act' (2025, annual declaration + HS-diploma requirement) FAILED \u2014 never passed the House, dead at the June 1, 2025 adjournment; no replacement enacted as of Aug 2026. UNVERIFIED: ilga.gov and isbe.net were unreachable during review, so statute text was confirmed via FindLaw (current as of 2025) and ed.gov rather than the ILGA site directly.",
+    "notes": "Statute: 105 ILCS 5/26-1 (private-school exemption; People v. Levisen, 1950); the six-subject 'branches of education' list is ISBE guidance interpreting the statute, and instruction must be in English. HB 2827 'Homeschool Act' (2025, annual declaration + HS-diploma requirement) FAILED \u2014 never passed the House, dead at the June 1, 2025 adjournment; no replacement enacted as of Aug 2026. Verified against the linked U.S. Department of Education Illinois page (quotes 105 ILCS 5/26-1; registration with ISBE optional; no testing) 2026-11-01. ilga.gov still refused connections, so the statute was not read on the ILGA site itself.",
+    "parent_note": "Instruction must be in English. A 2025 bill that would have required an annual declaration failed, so registration stays voluntary.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -377,6 +392,7 @@
     "link": "https://www.ed.gov/birth-grade-12-education/education-choice/state-regulation-of-private-and-home-schools/indiana-state-regulation-of-private-and-home-schools",
     "hslda_link": "https://hslda.org/legal/indiana",
     "notes": "Instruction must be 'equivalent to that given in public schools' (IC 20-33-2-28, term undefined) and in English (IC 20-33-2-4); homeschools are exempt from state curriculum/program requirements (IC 20-33-2-12). Homeschool issues its own non-accredited diploma. No 2024\u20132026 law changes affecting these requirements found. IC 20-33-2-20 text verified current as of Jan 1, 2026 via FindLaw; in.gov was unreachable during review.",
+    "parent_note": "Instruction must be in English and equivalent to public school instruction. You issue your own diploma, which is not accredited.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -397,6 +413,7 @@
     "link": "https://ksrevisor.gov/statutes/chapters/ch72/072_031_0020.html",
     "hslda_link": "https://hslda.org/legal/kansas",
     "notes": "Only one option; registration statute is now K.S.A. 72-4346 (the 72-53,101 numbering was transferred back). Instruction must be 'planned and scheduled.' Disagreement: HSLDA lists periodic assessment, but the statute requires no testing \u2014 statute controls. No 2024-2026 statutory changes found.",
+    "parent_note": "Instruction must be planned and scheduled. Registration is a one-time online form, with no annual renewal.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -425,7 +442,8 @@
     "retention": "keep notice copies, attendance register, and scholarship reports updated each grading period; retain through high school (recommended - statute sets no retention period)",
     "link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53714",
     "hslda_link": "https://hslda.org/legal/kentucky",
-    "notes": "Instruction must be in English; the 8-subject list is KDE/HSLDA's enumeration of KRS 158.080's 'branches of study taught in the public schools' clause. KDE Homeschool Information Packet updated May 2026. 2024 HB 611 truancy law tightened public-school attendance enforcement (no homeschool-requirement change). UNVERIFIED: official KY sites geo-blocked non-US during this review; statute text verified via current FindLaw KRS mirror.",
+    "notes": "Instruction must be in English; the 8-subject list is KDE/HSLDA's enumeration of KRS 158.080's 'branches of study taught in the public schools' clause. KDE Homeschool Information Packet updated May 2026. 2024 HB 611 truancy law tightened public-school attendance enforcement (no homeschool-requirement change). Partly verified against apps.legislature.ky.gov 2026-11-01: the link resolves to KRS 159.030 (exemptions; private-school route). KRS 159.160 (pupil report within two weeks of the start of each school year), 159.040 (attendance register and scholarship reports, open to inspection) and 158.070 (1,062-hour instructional year, 170 attendance days, 185-day term) match. UNVERIFIED: since 2023 SB 81 (Acts ch. 154), KRS 158.080 (English, public-school branches, 158.070 calendar) reads 'Private and parochial schools certified in accordance with KRS 156.160(2)'; certification is voluntary, so whether the hours and subject rules still bind an uncertified home school depends on KDE interpretation. KDE pages (education.ky.gov) returned 403 on 2026-11-01.",
+    "parent_note": "The 1,062-hour / 170-day calendar is written for public and certified private schools. Whether it binds a home school is unclear, so many families keep that calendar to be safe.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -435,7 +453,7 @@
     "option": "BESE-approved Home Study Program (La. R.S. 17:236.1)",
     "notice": "annual \u2014 initial application to BESE within 15 days of starting (with certified birth certificate); renew by Oct 1 or within 12 months of initial approval, whichever is later",
     "subjects": [],
-    "days_hours": "180 days (per BESE application/guidelines; R.S. 17:236 sets a 180-day minimum session for schools)",
+    "days_hours": "180 days (per BESE application/guidelines; R.S. 17:236(B) has suspended the statutory 180-day session since 2005-06 and leaves the minimum session to BESE rules)",
     "attendance_records": false,
     "attendance_detail": "",
     "portfolio": true,
@@ -443,9 +461,10 @@
     "assessment": "annual renewal requires ONE of: standardized/LEAP/CAT score at or above passing level, documentation packet, or certified teacher's statement",
     "teacher_qualification": "none",
     "retention": "keep approval letters and each year's renewal evidence (test scores or portfolio packet); retain through high school for TOPS/diploma recognition (recommended)",
-    "link": "https://doe.louisiana.gov/topic-pages/louisiana-school-choice/home-study",
+    "link": "https://legis.la.gov/Legis/Law.aspx?d=80346",
     "hslda_link": "https://hslda.org/legal/louisiana",
-    "notes": "Alternative: registered nonpublic school not seeking state approval (R.S. 17:236) \u2014 notify prior school within 10 days, 180 days, annual attendance report to LDOE, no TOPS eligibility. UNVERIFIED: home study is described as the most-used option (HSLDA/guides; no official usage stats). No mandated subject list in 17:236.1, but R.S. 17:268 (all schools) requires Declaration of Independence (elementary) and Federalist Papers (high school). 2024-2026: LA GATOR ESA program launched 2025-26 as a separate funded route. legis.la.gov and doe.louisiana.gov geo-blocked non-US during review; statute verified via current FindLaw mirror.",
+    "notes": "Alternative: registered nonpublic school not seeking state approval (R.S. 17:236) \u2014 notify prior school within 10 days, 180 days, annual attendance report to LDOE, no TOPS eligibility. No mandated subject list in 17:236.1, but R.S. 17:268 (all schools) requires Declaration of Independence (elementary) and Federalist Papers (high school). 2024-2026: LA GATOR ESA program launched 2025-26 as a separate funded route. Verified against legis.la.gov R.S. 17:236.1 (application within 15 days, birth certificate, renewal by Oct 1 or 12 months, three renewal evidence options) and R.S. 17:236 2026-11-01; 2024 HB 550 (would have ended BESE approval) failed. Link changed from doe.louisiana.gov/topic-pages/louisiana-school-choice/home-study (HTTP 403, could not be confirmed) to the official statute page. Corrected days_hours: R.S. 17:236(B) has suspended the statutory 180-day session since 2005-06 and leaves the minimum to BESE rules. UNVERIFIED: the 180-day home study figure comes from BESE guidance, which could not be loaded (doe.louisiana.gov 403).",
+    "parent_note": "Renewal is due by Oct 1 or 12 months after first approval, whichever is later. A registered nonpublic school is another option, but its students are not eligible for TOPS.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -478,7 +497,8 @@
     "retention": "No statutory rule; keep approved plans, correspondence, progress reports/evaluations, and work samples (recommended: permanently)",
     "link": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter76/Section1",
     "hslda_link": "https://hslda.org/legal/massachusetts",
-    "notes": "Approval state \u2014 requirements (plan contents, hours statement, evaluation method) are negotiated with each district under the Charles factors; subjects derive from MGL c.71 \u00a7\u00a71-3. Districts may not require home visits or public-school hour compliance. Only one homeschool option (no umbrella/private-school alternative for home-based programs). No 2024-2026 statutory changes found. UNVERIFIED: the malegislature.gov/mass.gov/doe.mass.edu pages refused automated fetches during review, so the link could not be load-tested \u2014 the \u00a71 'otherwise instructed in a manner approved in advance by the superintendent or the school committee' language was confirmed via multiple sources quoting the statute.",
+    "notes": "Approval state \u2014 requirements (plan contents, hours statement, evaluation method) are negotiated with each district under the Charles factors; subjects derive from MGL c.71 \u00a7\u00a71-3. Districts may not require home visits or public-school hour compliance. Only one homeschool option (no umbrella/private-school alternative for home-based programs). No 2024-2026 statutory changes found. Verified against the MA DESE Home Schooling page (doe.mass.edu/homeschool), which links this exact statute URL 2026-11-01: G.L. c.76 s.1 governs; advance district approval; ages 6-16; educator licensing and structured learning time do not apply; districts review plans for content, materials, duration, methods and evaluation. malegislature.gov itself still refused connections.",
+    "parent_note": "You need district approval before you start. Districts cannot require home visits or make you follow public-school hours.",
     "reviewed": "2026-08",
     "regulation_level": "high"
   },
@@ -508,6 +528,7 @@
     "link": "https://marylandpublicschools.org/about/Documents/DSFSS/SSSP/HomeInstruct/COMAR13A.10.01.01HomeInstructionRegulation2019.pdf",
     "hslda_link": "https://hslda.org/legal/maryland",
     "notes": "Alternative: home instruction supervised by a bona fide church-organization school or a State Board-approved nonpublic school (umbrella, COMAR 13A.10.01.05) \u2014 exempts family from portfolio reviews by the school system. Locals may not impose requirements beyond COMAR. No 2024-2026 amendments found; current text last amended 2019. Note: reviews are capped at 3/school year (end of each semester), not 2 as sometimes summarized.",
+    "parent_note": "Joining a church or approved nonpublic school umbrella exempts you from school-system portfolio reviews. Without one, expect up to 3 portfolio reviews a year.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -539,6 +560,7 @@
     "link": "https://www.mainelegislature.org/legis/statutes/20-a/title20-asec5001-a.html",
     "hslda_link": "https://hslda.org/legal/maine",
     "notes": "Alternative: enrolling in a recognized/equivalent-instruction private school (incl. small 'REPS' schools). PL 2025, c.390 Pt. A \u00a7\u00a732-34 amended \u00a75001-A but only sub-\u00a72 (withdrawal/post-secondary exemptions) \u2014 home instruction notice and assessment provisions unchanged; filings can be made via Maine DOE's online Home Instruction Portal. Source disagreement: HSLDA's how-to says send the annual Sept 1 letter to the superintendent, but the statute requires filing with both school officials and the Commissioner \u2014 statute controls.",
+    "parent_note": "File the first notice within 10 days of starting, with both your school unit and the Commissioner. Each year by Sept 1, send both a letter of continuance and your assessment.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -569,6 +591,7 @@
     "link": "https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-380-1561",
     "hslda_link": "https://hslda.org/legal/michigan",
     "notes": "Alternative: nonpublic-school option under 380.1561(3)(a) (comparable subjects; certified teacher unless religious objection; voluntary MDE registration form \u2014 required only for auxiliary services). A family may claim both exemptions (380.1561(4)). Compulsory ages 6-18. The 2024 homeschool-registry proposal was never formally introduced and no registration bill was enacted through 2025-2026; MDE registration remains voluntary. Statute unchanged (verified current through PA 2 of 2025).",
+    "parent_note": "Michigan also has a nonpublic-school option, and a family may claim both exemptions. Registration with the state is voluntary.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   },
@@ -598,6 +621,7 @@
     "link": "https://www.revisor.mn.gov/statutes/cite/120A.22",
     "hslda_link": "https://hslda.org/legal/minnesota",
     "notes": "Verified against 2025 Minnesota Statutes. No recent reduction in parent reporting: 120A.24 subd 1 last amended 2013 (first-year full report + annual letter of intent has been the rule since 2011); the 2025 amendment (c 10 art 1 s 3) changed only district-to-state/county reporting (subd 4). Homeschools accredited by a recognized agency are exempt from testing and documentation requirements. Immunization statement also due with enrollment reports (MN Stat 121A.15). Compulsory ages 7-17.",
+    "parent_note": "Send an immunization statement with your enrollment report. Homeschools accredited by a recognized agency are exempt from the testing and documentation rules.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -624,6 +648,7 @@
     "link": "https://revisor.mo.gov/main/OneSection.aspx?section=167.012",
     "hslda_link": "https://hslda.org/legal/missouri",
     "notes": "SB 727/HB 2287 (2024, eff. 8/28/2024) moved the home-school definition and the 1,000/600/400-hour and records rules from 167.031 into new 167.012 \u2014 substance unchanged \u2014 and created the alternative FPE (Family Paced Education) school category (167.013, identical hours/records) for families using MOScholars ESA funds; the statutory term is 'FPE', not 'FLEX' (source disagreement with some summaries). 2025 SB 63 (eff. 8/28/2025) abolished the optional declaration of enrollment. HSLDA lists 'one option' though the statute now defines two (home school vs FPE school). Statute text verified from official revisor.mo.gov pages via Jan-May 2026 archived copies (live site refused automated connections).",
+    "parent_note": "Since August 2025 there is no declaration of enrollment to file. Families using MOScholars funds use the FPE school category, which has the same hours and records rules.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -644,6 +669,7 @@
     "link": "https://mdek12.org/sites/default/files/documents/OAE/OCSA/Docs/home-school---ms-code-37-13-91%20(1).pdf",
     "hslda_link": "https://hslda.org/legal/mississippi",
     "notes": "Only requirement is the annual certificate; a 'legitimate' home instruction program is simply one not operated to circumvent compulsory attendance, and the statute bars collecting any information beyond the listed items. 10-day cure period after written notice of noncompliance. Compulsory ages 6-17. HSLDA's banner text ('No notice') conflicts with the statute and HSLDA's own table \u2014 the certificate is required annually; statute wins. No 2024-2026 changes found.",
+    "parent_note": "The district may not ask for more than the items on the certificate. If you get a written notice of noncompliance, you have 10 days to fix it.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -672,6 +698,7 @@
     "link": "https://archive.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html",
     "hslda_link": "https://hslda.org/legal/montana",
     "notes": "HB 778 (2025) split home schools from nonpublic schools in MCA 20-5-109 and removed the immunization-record and building health/safety requirements for homeschools; annual county notice and attendance records remain. Single legal option (nonpublic school is a separate category).",
+    "parent_note": "A 2025 law removed the immunization-record and building health and safety rules for homeschools. You must still notify the county each year and keep attendance records.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -692,6 +719,7 @@
     "link": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_115C/Article_39.html",
     "hslda_link": "https://hslda.org/legal/north-carolina",
     "notes": "Homeschool may register as religious or non-religious (same requirements). Subjects are not mandated; only the test content areas are specified. No recent law changes found (as of HSLDA review Mar 2025 and 2026 sources).",
+    "parent_note": "You may give the yearly test yourself. Keep the results available for inspection for at least 1 year.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -715,6 +743,7 @@
     "link": "https://ndlegis.gov/cencode/t15-1c23.pdf",
     "hslda_link": "https://hslda.org/legal/north-dakota",
     "notes": "DISAGREEMENT: HSLDA's compliance guide says the statement of intent may be filed 5 days before starting; NDCC 15.1-23-02 requires at least 14 days \u2014 the statute controls and 14 days is reported here. Alternative: private/parochial school. No 2024-2026 changes found.",
+    "parent_note": "File the statement of intent at least 14 days before you start. A parent who is a licensed teacher or holds a bachelor's degree is exempt from the testing rule.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -741,6 +770,7 @@
     "link": "https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601",
     "hslda_link": "https://hslda.org/legal/nebraska",
     "notes": "LB 1027 (2024) was the biggest change since 1984: removed curriculum/instructor reporting and NDE testing/visit authority; annual filing and hours remain. Alternative: approved/accredited private school enrollment.",
+    "parent_note": "Since 2024 the state can no longer test your child or visit your home school. The annual filing by July 15 and the hours rule still apply.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -772,7 +802,8 @@
     "retention": "No longer mandated; voluntarily keep work samples, transcripts, and certificates of completion (useful for college admission and any truancy/CPS inquiry)",
     "link": "https://gc.nh.gov/rsa/html/xv/193-a/193-a-mrg.htm",
     "hslda_link": "https://hslda.org/legal/new-hampshire",
-    "notes": "Major 2026 change: HB 1268 removed mandatory notification, annual evaluation, and recordkeeping; Ed 315 rules repealed; NH DOE no longer oversees home education (most sections effective 7/1/2026, some 1/1/2027). HSLDA's compliance page was outdated pending update as of Aug 2026 (statute/NH DOE control). UNVERIFIED: whether the enacted text altered the RSA 193-A subject-definition list (list shown is the pre-existing definition, reported as retained).",
+    "notes": "Major 2026 change: HB 1268 removed mandatory notification, annual evaluation, and recordkeeping; Ed 315 rules repealed; NH DOE no longer oversees home education (most sections effective 7/1/2026, some 1/1/2027). HSLDA's compliance page was outdated pending update as of Aug 2026 (statute/NH DOE control). UNVERIFIED: whether the enacted text altered the RSA 193-A subject-definition list (list shown is the pre-existing definition, reported as retained). Re-check 2026-11-01: gc.nh.gov (RSA text and bill status) and education.nh.gov returned HTTP 403 again, so the enacted text is still not verified. NHPR (2026-07-13) confirms the signing and that notification, annual evaluation and recordkeeping are now optional; it adds that existing rules stay for home-educated students who take public school courses or activities.",
+    "parent_note": "A July 2026 law made notification, annual evaluation and record keeping optional. Rules still apply to students who take public school courses or activities.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   },
@@ -793,6 +824,7 @@
     "link": "https://www.nj.gov/education/genfo/faq/faq_homeschool.shtml",
     "hslda_link": "https://hslda.org/legal/new-jersey",
     "notes": "Instruction must be 'academically equivalent' to public school (equivalent, not identical); burden shifts to parent only if the district shows credible evidence of non-education. No recent law changes found (2024-2026).",
+    "parent_note": "Districts sometimes ask for a notice, but the law does not require one. Instruction must be academically equivalent to public school, not identical.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   },
@@ -819,6 +851,7 @@
     "link": "https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/",
     "hslda_link": "https://hslda.org/legal/new-mexico",
     "notes": "Alternative: enrollment in a private school. No recent substantive changes found (2024-2026).",
+    "parent_note": "",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -844,6 +877,7 @@
     "link": "https://www.leg.state.nv.us/nrs/nrs-388d.html",
     "hslda_link": "https://hslda.org/legal/nevada",
     "notes": "Single homeschool option; districts cannot deny the notice. Immunizations not required for homeschoolers. No recent substantive changes found (2024-2026).",
+    "parent_note": "The district cannot deny your notice, and homeschoolers do not need immunizations. Refile only if your child's name or address changes.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -870,6 +904,7 @@
     "link": "https://www.nysed.gov/nonpublic-schools/home-instruction",
     "hslda_link": "https://hslda.org/legal/new-york",
     "notes": "Highest-regulation tier. NYC families file with the NYC DOE Office of Home Schooling. No statewide regulatory changes found 2024-2026. NYSED site was unreachable (TLS error) at review time; details cross-checked against 8 NYCRR 100.10 via HSLDA and secondary sources, which agree.",
+    "parent_note": "New York City families file with the NYC DOE Office of Home Schooling, not a local district.",
     "reviewed": "2026-08",
     "regulation_level": "high"
   },
@@ -897,6 +932,7 @@
     "link": "https://codes.ohio.gov/ohio-revised-code/section-3321.042",
     "hslda_link": "https://hslda.org/legal/ohio",
     "notes": "2023 budget bill HB 33 replaced the OAC 3301-34 rules (900 hours, teacher qualification, assessment, curriculum outline) with notice-only ORC 3321.042 \u2014 verified current as of Aug 2026. Alternative: non-chartered, non-tax-supported ('-08') religious school.",
+    "parent_note": "Ohio dropped its 900-hour, testing and teacher-qualification rules in 2023. Only the annual notice remains, due within 5 days if you start mid-year.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -917,6 +953,7 @@
     "link": "https://oklahoma.gov/education/services/school-choice/home-school.html",
     "hslda_link": "https://hslda.org/legal/oklahoma",
     "notes": "Only state whose constitution expressly protects 'other means of education'; no testing, home visits, or inspections. Courts suggest instruction be equivalent/comparable to public school; HSLDA recommends math, language arts, science, social studies. No recent law changes found (2024-2026).",
+    "parent_note": "Oklahoma requires no notice, testing or home visits. Courts expect instruction comparable to public school, roughly 180 days a year.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   },
@@ -937,6 +974,7 @@
     "link": "https://www.oregon.gov/ode/learning-options/HomeSchool/Pages/default.aspx",
     "hslda_link": "https://hslda.org/legal/oregon",
     "notes": "No subject, hours, or teacher requirements \u2014 regulation is via interval testing only. Alternatives: enrollment in a private or online school (exempts from homeschool statute). No 2024-2026 changes found.",
+    "parent_note": "The tester must be a qualified neutral person, not a family member. Keep the scores and send them only if the ESD asks.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -960,6 +998,7 @@
     "link": "https://www.legis.state.pa.us/cfdocs/legis/LI/uconsCheck.cfm?txtType=HTM&yr=1949&sessInd=0&smthLwInd=0&act=14&chpt=13&sctn=27&subsctn=1",
     "hslda_link": "https://hslda.org/legal/pennsylvania",
     "notes": "Highest-regulation tier. Since Act 39 (2014), the portfolio goes to the evaluator only; the district receives just the June 30 certification. Supervisors may issue state-recognized high school diplomas. Alternatives: PA-certified private tutor (\u00a71327(a)); church/day-school satellite programs; accredited day-school extension. No 2024-2026 statutory changes found.",
+    "parent_note": "Your portfolio goes to the evaluator only; the district gets just the evaluator's certification by June 30. Supervisors may issue a state-recognized high school diploma.",
     "reviewed": "2026-08",
     "regulation_level": "high"
   },
@@ -988,7 +1027,8 @@
     "retention": "Statute silent beyond keeping/returning the attendance register; recommended practice: keep copies of approvals, attendance registers, and work samples for at least 2 years and high school records permanently",
     "link": "https://ride.ri.gov/students-families/education-programs/home-schooling",
     "hslda_link": "https://hslda.org/legal/rhode-island",
-    "notes": "Approval state: school committee must approve the at-home program; denials appealable to the RI Commissioner of Education (16-19-2). Statute (16-19-2) lists only the seven core subjects taught in English; HSLDA adds health/PE from 16-22-4 \u2014 a sourcing difference, not a conflict. Statute does not literally say 'annual' notice or '180 days' \u2014 those derive from the 'substantially equal' attendance clause and district practice. 2024\u20132026: H 8531 (2026) would have expanded committee power to delay/deny approval; held for further study May 2026 and died \u2014 no law changes enacted. UNVERIFIED: ride.ri.gov and webserver.rilin.state.ri.us refused automated connections; statute text verified via FindLaw's RI code (current through Jan 1, 2026) and the RIDE URL confirmed via search results but not loaded directly",
+    "notes": "Approval state: school committee must approve the at-home program; denials appealable to the RI Commissioner of Education (16-19-2). Statute (16-19-2) lists only the seven core subjects taught in English; HSLDA adds health/PE from 16-22-4 \u2014 a sourcing difference, not a conflict. Statute does not literally say 'annual' notice or '180 days' \u2014 those derive from the 'substantially equal' attendance clause and district practice. 2024\u20132026: H 8531 (2026) would have expanded committee power to delay/deny approval; held for further study May 2026 and died \u2014 no law changes enacted. UNVERIFIED: ride.ri.gov and webserver.rilin.state.ri.us refused automated connections; statute text verified via FindLaw's RI code (current through Jan 1, 2026) and the RIDE URL confirmed via search results but not loaded directly. Re-check 2026-11-01: ride.ri.gov returned HTTP 403 and rilegislature.gov refused connections, so the link and statute are still not verified against an official source.",
+    "parent_note": "Your school committee must approve the program. If it denies approval, you can appeal to the Rhode Island Commissioner of Education.",
     "reviewed": "2026-08",
     "regulation_level": "high"
   },
@@ -1016,6 +1056,7 @@
     "link": "https://www.scstatehouse.gov/code/t59c065.php",
     "hslda_link": "https://hslda.org/legal/south-carolina",
     "notes": "Three legal options: (1) district board approval, 59-65-40 \u2014 parent baccalaureate OR diploma/GED+exam, 4.5-hr/180-day year, annual statewide testing; used by under 1% of SC homeschoolers; (2) SCAIHS membership, 59-65-45 \u2014 180 days, same subjects, SCAIHS accountability; (3) accountability associations, 59-65-47 \u2014 used by the vast majority (~40 associations exist). Statutes last amended 1992/1996 \u2014 no 2024\u20132026 amendments found; 2025-26 pending bills (H.3802 extracurricular access; S.62 ESA definitions) do not change homeschool requirements",
+    "parent_note": "Most families use Option 3, an accountability association. Option 1 (district approval) is the only option with annual statewide testing.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -1039,6 +1080,7 @@
     "link": "https://sdlegislature.gov/Statutes/13-27-3",
     "hslda_link": "https://hslda.org/legal/south-dakota",
     "notes": "Verified against the enrolled text of 2021 SB 177: notification is one-time (13-27-7) and the old grades 4/8/11 standardized-test mandate was removed. SD DOE confirms one-time filing and offers an online portal (altinstructionnotification.appssd.sd.gov). Districts must lend textbooks free (ages 5-19); alternative-instruction students may join SDHSAA athletics/activities (transcript + proof of age required) and enroll part-time (13-28-51). 2024\u20132026: no amendments to ch. 13-27 requirements found through Aug 2026",
+    "parent_note": "Districts must lend textbooks free. Your child may join school athletics and activities or enroll part-time.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -1046,7 +1088,7 @@
     "code": "TN",
     "name": "Tennessee",
     "option": "Independent home school (TCA 49-6-3050(b))",
-    "notice": "annual \u2014 notice of intent to the local director of schools prior to each school year (children's names/ages/grade levels, school location, proposed curriculum, proposed hours, parent-teacher qualifications, plus proof of immunization per TCA 49-6-5001)",
+    "notice": "annual \u2014 notice of intent to the local director of schools prior to each school year (children's names/ages/grade levels, subjects, daily hours of instruction, parent contact details, and proof of the parent-teacher's high school diploma or equivalency); proof of vaccination is not required",
     "subjects": [],
     "days_hours": "180 days/year, at least 4 hours/day",
     "attendance_records": true,
@@ -1058,7 +1100,8 @@
     "retention": "Statute requires attendance records be kept and submitted annually but sets no retention period and is otherwise silent; recommended practice: permanently retain copies of each notice of intent, attendance submissions, test results, and (for high school) course descriptions, grades, and a transcript",
     "link": "https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html",
     "hslda_link": "https://hslda.org/legal/tennessee",
-    "notes": "No specific subjects mandated for the independent option (parent submits a 'proposed curriculum'); tested subjects are ELA and math. Major 2026 change: HB 1729/SB 2636, signed May 1, 2026, effective immediately \u2014 parents may choose any nationally normed ELA/math test instead of the state test for grades 5/7/9, and former 49-6-3050(b)(6) (remedial-consultation rules and the director's power to force school enrollment after two low test administrations) was REPEALED. Many official summaries (federal ed.gov page, older TDOE materials, and possibly the TN DOE page linked here) still describe the repealed penalty scheme \u2014 the amended statute wins. Alternatives exempting a family from all of the above: church-related umbrella school (TCA 49-50-801) or accredited online school. District 'August 1' filing deadlines are local practice, not statutory. UNVERIFIED: tn.gov pages refused automated connections, so the linked TN DOE URL could not be load-tested; statute text verified via TNHEA's posted copy of TCA 49-6-3050 and the enrolled amendment text of HB 1729. A claimed $20/week late-registration fee on one non-official site does not appear in the statute",
+    "notes": "No specific subjects mandated for the independent option (parent submits a 'proposed curriculum'); tested subjects are ELA and math. Major 2026 change: HB 1729/SB 2636, signed May 1, 2026, effective immediately \u2014 parents may choose any nationally normed ELA/math test instead of the state test for grades 5/7/9, and former 49-6-3050(b)(6) (remedial-consultation rules and the director's power to force school enrollment after two low test administrations) was REPEALED. Many official summaries (federal ed.gov page, older TDOE materials, and possibly the TN DOE page linked here) still describe the repealed penalty scheme \u2014 the amended statute wins. Alternatives exempting a family from all of the above: church-related umbrella school (TCA 49-50-801) or accredited online school. District 'August 1' filing deadlines are local practice, not statutory. Verified against the linked TN DOE page and its 'Independent Home School Requirements' PDF (revised June 2026) and Intent to Home School form 2026-11-01: 4 hours/day for 180 days, annual intent, attendance records submitted at year end, grade 5/7/9 test choice, HS diploma/equivalency. The page no longer describes the repealed penalty scheme. Corrected notice: removed 'proof of immunization per TCA 49-6-5001' (TDOE: proof of vaccination not required; 2023 HB 252/SB 644 removed it) and added the diploma-proof requirement.",
+    "parent_note": "Since May 2026 you may choose any nationally normed English and math test for grades 5, 7 and 9. The old rule that forced school enrollment after low scores is gone.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -1084,7 +1127,8 @@
     "retention": "Statute silent \u2014 no records are required to be kept or produced; recommended practice: keep a copy of the written curriculum, samples of work, and a self-issued high school transcript/diploma for college admission, employment, and driver's-license paperwork",
     "link": "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling",
     "hslda_link": "https://hslda.org/legal/texas",
-    "notes": "Plainly: Texas requires no notice, no registration, no testing, no attendance or other records, no minimum days/hours, and no teacher qualifications. The entire legal standard, from Leeper: instruction must be bona fide (not a sham), from a written curriculum (electronic/online counts), covering the five listed subjects. TEA states it does not regulate, monitor, approve, register, or accredit homeschool programs and issues no diplomas. 2025: SB 2 (89th Leg.) created the Education Freedom Accounts ESA program (launching 2026-27; ~$2,000/yr for homeschool participants) \u2014 opt-in only, does not change baseline homeschool law. UNVERIFIED: whether ESA-participating homeschoolers face any program assessment requirement. Note: statutes.capitol.texas.gov was unreachable from the research environment; TEC 25.086 text verified via texas.public.law",
+    "notes": "Plainly: Texas requires no notice, no registration, no testing, no attendance or other records, no minimum days/hours, and no teacher qualifications. The entire legal standard, from Leeper: instruction must be bona fide (not a sham), from a written curriculum (electronic/online counts), covering the five listed subjects. TEA states it does not regulate, monitor, approve, register, or accredit homeschool programs and issues no diplomas. 2025: SB 2 (89th Leg.) created the Education Freedom Accounts ESA program (launching 2026-27; ~$2,000/yr for homeschool participants) \u2014 opt-in only, does not change baseline homeschool law. Verified against the linked TEA home schooling page 2026-11-01 (TEA does not regulate, monitor, approve or register home schools; Leeper; a district may ask in writing for a letter of assurance that the child is home schooled). The Texas Comptroller TEFA FAQ (2026-11-01) places the annual norm-referenced test duty on participating private schools and states none for homeschool participants.",
+    "parent_note": "If you withdraw from public school, send a short written withdrawal letter to avoid a truancy referral. A district may ask in writing for a letter of assurance.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   },
@@ -1104,7 +1148,8 @@
     "retention": "Statute silent \u2014 recommended practice: keep the notification and the district's receipt/excuse certificate for each child (proof of exemption), plus basic records of coursework for high school credit purposes",
     "link": "https://schools.utah.gov/parent/homeschool",
     "hslda_link": "https://hslda.org/legal/utah",
-    "notes": "Parent is solely responsible for the child's education; since the 2017 amendments the district may not evaluate or supervise the program or require specific curriculum, credentials, testing, or set days/hours (per USBE). Recent changes: SB 56 (2024) removed notarization; HB 209 'Homeschool Amendments' (2025, eff. May 7, 2025) replaced the signed affidavit with a one-time notification/letter of intent, required a district receipt within 30 days, and removed the criminal-background attestation; affidavits filed before May 7, 2025 remain valid without refiling. Source disagreement: UHEA's 'Filing Your Affidavit' page still describes the pre-2025 affidavit process \u2014 outdated; statute and USBE guidance win. UNVERIFIED: exact post-HB 209 statutory wording of 53G-6-204's certificate-of-exemption subsection (le.utah.gov unreachable from research environment; verified via USBE guidance, HB 209 summaries, and district implementations)",
+    "notes": "Parent is solely responsible for the child's education; since the 2017 amendments the district may not evaluate or supervise the program or require specific curriculum, credentials, testing, or set days/hours (per USBE). Recent changes: SB 56 (2024) removed notarization; HB 209 'Homeschool Amendments' (2025, eff. May 7, 2025) replaced the signed affidavit with a one-time notification/letter of intent, required a district receipt within 30 days, and removed the criminal-background attestation; affidavits filed before May 7, 2025 remain valid without refiling. Source disagreement: UHEA's 'Filing Your Affidavit' page still describes the pre-2025 affidavit process \u2014 outdated; statute and USBE guidance win. Verified against le.utah.gov Utah Code 53G-6-204 (current version, effective 5/7/2025) and the linked USBE page 2026-11-01: one-time initial notification (may include a letter of intent); board acknowledges receipt within 30 days; boards may not require records, credentials, inspections or testing; pre-May 7, 2025 notifications/affidavits need no refiling.",
+    "parent_note": "Since May 2025 you file a one-time notification or letter of intent; no affidavit or notary is needed. Affidavits filed before then stay valid.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -1125,6 +1170,7 @@
     "link": "https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/",
     "hslda_link": "https://hslda.org/legal/virginia",
     "notes": "Failure to file adequate evidence of progress leads to one-year probation with an approved remediation plan; continued failure means home instruction under this statute must cease. Alternatives: religious exemption under \u00a7 22.1-254(B)(1) (school board must excuse; no notice/testing thereafter), certified tutor under \u00a7 22.1-254(A), or private/denominational school. Statute last amended 2022; no 2024\u20132026 amendments found. Sources agreed on all points (statute, HSLDA, HEAV)",
+    "parent_note": "Missing the Aug 1 progress evidence leads to one year of probation with a remediation plan. A religious exemption is an alternative with no notice or testing afterward.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -1154,7 +1200,8 @@
     "retention": "Parent must maintain records of the annual assessment (attested in the notice) plus the AOE acknowledgment letter; statute silent on duration \u2014 recommended practice: keep assessment records and acknowledgments through high school completion for transfer/diploma purposes",
     "link": "https://legislature.vermont.gov/statutes/section/16/003/00166b",
     "hslda_link": "https://hslda.org/legal/vermont",
-    "notes": "Major overhaul by Act 66 of 2023 (H.461, eff. 7/1/2023): no more minimum-course-of-study narrative, prior-year progress filings, or instructor-credential submissions; AOE 'completeness' reviews and enrollment hearings eliminated; assessments now kept at home rather than filed. No 2024\u20132026 amendments found. UNVERIFIED: legislature.vermont.gov and education.vermont.gov refused automated fetching, so the linked URL could not be load-tested; statute content cross-verified via FindLaw, Justia's 2025 edition, and HSLDA, which all agree",
+    "notes": "Major overhaul by Act 66 of 2023 (H.461, eff. 7/1/2023): no more minimum-course-of-study narrative, prior-year progress filings, or instructor-credential submissions; AOE 'completeness' reviews and enrollment hearings eliminated; assessments now kept at home rather than filed. No 2024\u20132026 amendments found. Verified against the linked legislature.vermont.gov 16 V.S.A. s.166b (updated through the 2026 session; last amended 2023, No. 66) 2026-11-01: notice 10 business days before start, annual notice (k), 175-day attestation, five assessment options kept at home, AOE acknowledgment within 10 business days.",
+    "parent_note": "Keep the year-end assessment at home; you do not send it to the state. The state's written acknowledgment of your notice is your proof of enrollment.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -1186,7 +1233,8 @@
     "retention": "Parent keeps standardized test scores/annual assessments, immunization records, and any other instructional records as the child's permanent record; statute sets no duration \u2014 recommended practice: retain through and beyond high school, since the parent-issued transcript/diploma and transfer placement rely on them",
     "link": "https://ospi.k12.wa.us/student-success/learning-alternatives/home-based-instruction",
     "hslda_link": "https://hslda.org/legal/washington",
-    "notes": "Alternative: private-school extension program under RCW 28A.195.010(4) (no declaration of intent needed). Declaration-of-intent details sit in RCW 28A.200.011; parent duties (records, testing) in 28A.200.010. Source disagreement: HSLDA phrases the quantity rule as '180 days per year, or average 1,000 hours per year'; the statute requires hours per grade level as established for approved private schools \u2014 statute controls, practical effect the same. Compulsory ages 8-18; SB 5020 (2023-24, would have lowered compulsory age to 6) died in committee April 2024. No 2024\u20132026 amendments found. UNVERIFIED: app.leg.wa.gov refused automated fetching, so RCW pages could not be load-tested; OSPI link verified to load, statute text cross-verified via an archived full-text copy, OSPI, and HSLDA",
+    "notes": "Alternative: private-school extension program under RCW 28A.195.010(4) (no declaration of intent needed). Declaration-of-intent details and parent duties (records, testing) both sit in RCW 28A.200.010(1) (corrected 2026-11-01: RCW 28A.200.011 does not exist). Source disagreement: HSLDA phrases the quantity rule as '180 days per year, or average 1,000 hours per year'; the statute requires hours per grade level as established for approved private schools \u2014 statute controls, practical effect the same. Compulsory ages 8-18; SB 5020 (2023-24, would have lowered compulsory age to 6) died in committee April 2024. No 2024\u20132026 amendments found. Verified against app.leg.wa.gov RCW 28A.200.010, 28A.225.010 and 28A.195.010, and the linked OSPI page 2026-11-01.",
+    "parent_note": "A private-school extension program is an alternative that needs no declaration of intent. Compulsory attendance applies from age 8 to 18.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -1214,6 +1262,7 @@
     "link": "https://dpi.wi.gov/parental-education-options/home-based",
     "hslda_link": "https://hslda.org/legal/wisconsin",
     "notes": "Program must provide a sequentially progressive curriculum of fundamental instruction in the six subject areas, be privately controlled, not be operated to circumvent compulsory attendance, and serve only one family unit (\u00a7 115.001(3g)). Canonical statute URL: https://docs.legis.wisconsin.gov/statutes/statutes/118/165 (refused automated connections; text verified via Wisconsin Legislative Council brief and DPI pages). No testing, no state-mandated records, no teacher qualifications, no immunization filing. 2024\u20132026: no legislative changes found. Compulsory ages 6-18. No disagreements between DPI, statute, and HSLDA",
+    "parent_note": "The enrollment report is not an application; neither the state nor the district may approve or deny it. A program may serve only one family.",
     "reviewed": "2026-08",
     "regulation_level": "low"
   },
@@ -1240,6 +1289,7 @@
     "link": "https://code.wvlegislature.gov/18-8-1/",
     "hslda_link": "https://hslda.org/legal/west-virginia",
     "notes": "Alternatives: county-board-approval option under \u00a7 18-8-1(b) (board sets qualifications/assessment, 180-day term) and learning-pod/microschool notice options (added 2021, HB 2003). Remediation duty if assessment shows unacceptable progress. 2024\u20132026: NO enacted changes to \u00a7 18-8-1 \u2014 Raylee's Law (barring home instruction during pending CPS abuse/neglect investigations) passed the House in 2024 and 2025 but died in the Senate, and failed again March 2026; SB 966 (2026, would have removed assessment and subject requirements) moved to the inactive calendar. Source access: code.wvlegislature.gov and wvde.us bot-block automated fetches; statute text verified via FindLaw mirror (current through Jan 1, 2024, confirmed unchanged through the 2026 session) plus HSLDA and CHEWV \u2014 all consistent. Compulsory ages 6-17",
+    "parent_note": "Assess every year, but submit results by June 30 only in grades 3, 5, 8 and 11. You must remediate if progress is not acceptable.",
     "reviewed": "2026-08",
     "regulation_level": "moderate"
   },
@@ -1267,7 +1317,8 @@
     "retention": "Statute silent; recommended practice: keep a curriculum description and work samples showing a 'basic academic educational program' (sequentially progressive fundamental instruction in the seven subjects) in case compliance is ever questioned",
     "link": "https://edu.wyoming.gov/parents/homeschooling/",
     "hslda_link": "https://hslda.org/legal/wyoming",
-    "notes": "2025 law change (note: 2025 HB 46, not 2024 as sometimes cited): confirmed by the Wyoming DOE page ('Per HB 46, effective July 1, 2025, the homeschooling entity is no longer required to submit this curriculum to the local school district'), HSLDA, and news reports; pre-HB 46 statute mirrors (Justia/FindLaw current Jan 1, 2024) still show the old curriculum-submission language and are outdated. What remains: a basic academic educational program per \u00a7 21-4-101(a)(vi); home-based program limited to children of a single family unit. HSLDA's second legal option is operating as/under a church or religious school. Compulsory ages 7-16. UNVERIFIED: exact post-amendment wording of \u00a7 21-4-102(b) (wyoleg.gov and mirrors blocked automated access); substance confirmed via WY DOE, HSLDA, and news coverage, which all agree",
+    "notes": "2025 law change (note: 2025 HB 46, not 2024 as sometimes cited): confirmed by the Wyoming DOE page ('Per HB 46, effective July 1, 2025, the homeschooling entity is no longer required to submit this curriculum to the local school district'), HSLDA, and news reports; pre-HB 46 statute mirrors (Justia/FindLaw current Jan 1, 2024) still show the old curriculum-submission language and are outdated. What remains: a basic academic educational program per \u00a7 21-4-101(a)(vi); home-based program limited to children of a single family unit. HSLDA's second legal option is operating as/under a church or religious school. Compulsory ages 7-16. Verified against wyoleg.gov Title 21 (W.S. 21-4-101, 21-4-102 current text, no curriculum-submission duty) and the linked WY DOE page 2026-11-01. Clarification: the in-person withdrawal meeting in 21-4-102(c) applies only when the parent has not otherwise notified the district of enrolling the child in a home-based program; 21-4-102(d) deems ESA participants compliant.",
+    "parent_note": "Since July 1, 2025, you no longer submit a curriculum to the district. If your child is enrolled in public school, notify the district of the withdrawal.",
     "reviewed": "2026-08",
     "regulation_level": "none"
   }
